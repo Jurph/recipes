@@ -13,6 +13,7 @@
 
 - [Corn Pone](corn%20pone.md)
 - [Kenji's Buttermilk Waffles](waffles.md)
+- [Kenji's Buttermilk Pancakes](pancakes.md)
 
 ## Sauces
 
